@@ -4,19 +4,18 @@
     "url": "https://vgmdb.info",
     "icon": "https://icons.duckduckgo.com/ip3/vgmdb.info.ico",
     "slug": "vg-mdb-api",
-    "status": "up",
+    "status": "down",
     "uptime": "87.49%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "71.19%",
+    "uptimeDay": "99.98%",
+    "uptimeWeek": "72.25%",
     "uptimeMonth": "29.26%",
     "uptimeYear": "51.44%",
     "time": 8859,
-    "timeDay": 19542,
-    "timeWeek": 10629,
-    "timeMonth": 10623,
-    "timeYear": 10952,
+    "timeDay": 9913,
+    "timeWeek": 9891,
+    "timeMonth": 10153,
+    "timeYear": 10938,
     "dailyMinutesDown": {
-      "2026-05-09": 19,
       "2026-05-10": 155,
       "2026-05-11": 451,
       "2026-05-12": 189,
@@ -219,7 +218,8 @@
       "2026-11-13": 1440,
       "2026-12-04": 149,
       "2026-12-05": 284,
-      "2026-12-06": 747
+      "2026-12-06": 747,
+      "2026-12-08": 0
     }
   },
   {
@@ -263,7 +263,7 @@
     "timeMonth": 433,
     "timeYear": 3902,
     "dailyMinutesDown": {
-      "2026-12-08": 566,
+      "2026-12-08": 673,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
